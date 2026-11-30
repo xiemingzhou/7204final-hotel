@@ -1,0 +1,4 @@
+﻿data_scope,channel,n,small_n,median,q1,q3
+FULL DATA,Direct,14645,False,19.0,1.0,90.0
+FULL DATA,Travel agent / operator,97870,False,83.0,28.0,173.0
+FULL DATA,Corporate,6677,False,9.0,3.0,38.0

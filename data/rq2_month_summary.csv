@@ -1,0 +1,25 @@
+﻿data_scope,hotel,arr_month_num,arrival_month_name,n,small_n,median,q1,q3
+FULL DATA,City Hotel,1,January,895,False,77.6,66.0,89.0
+FULL DATA,City Hotel,2,February,1408,False,81.0,69.5275,91.0
+FULL DATA,City Hotel,3,March,1901,False,85.0,70.0,101.0
+FULL DATA,City Hotel,4,April,1987,False,96.3,84.15,112.5
+FULL DATA,City Hotel,5,May,2175,False,110.0,90.95,129.0
+FULL DATA,City Hotel,6,June,2169,False,108.42,90.67,121.0
+FULL DATA,City Hotel,7,July,2051,False,111.0,90.375,137.7
+FULL DATA,City Hotel,8,August,2106,False,115.64,96.3,143.965
+FULL DATA,City Hotel,9,September,2266,False,117.0,96.0,144.0
+FULL DATA,City Hotel,10,October,2218,False,109.65,90.0,129.6225
+FULL DATA,City Hotel,11,November,1709,False,89.55,75.0,111.0
+FULL DATA,City Hotel,12,December,1369,False,88.4,75.0,110.5
+FULL DATA,Resort Hotel,1,January,738,False,44.0,38.0,54.0
+FULL DATA,Resort Hotel,2,February,1086,False,48.875,39.0,64.0
+FULL DATA,Resort Hotel,3,March,1371,False,53.0,40.0,68.0
+FULL DATA,Resort Hotel,4,April,1307,False,66.42,52.2,85.0
+FULL DATA,Resort Hotel,5,May,1285,False,68.6,54.06,85.0
+FULL DATA,Resort Hotel,6,June,966,False,91.44999999999999,70.4,126.6925
+FULL DATA,Resort Hotel,7,July,967,False,155.65,115.2,191.325
+FULL DATA,Resort Hotel,8,August,1093,False,194.0,148.79,229.0
+FULL DATA,Resort Hotel,9,September,1058,False,92.0,70.5,132.825
+FULL DATA,Resort Hotel,10,October,1383,False,61.0,49.0,77.4
+FULL DATA,Resort Hotel,11,November,1029,False,48.0,37.8,63.0
+FULL DATA,Resort Hotel,12,December,1007,False,60.0,44.0,84.0

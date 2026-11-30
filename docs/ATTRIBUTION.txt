@@ -1,0 +1,11 @@
+Sources and attribution
+
+Team: University of Macau, CISC7204 Class K - Team 03.
+Project repository: https://github.com/xiemingzhou/hotel-booking-analysis
+Reference project commit: 1e7eccb55c9c9c93aadb210326afd945200af044
+Figures F3/F7/F8, the application screenshot and summary CSVs are derived team outputs; no plotted values were changed for the portfolio.
+Original inputs and dataset reuse terms are documented in the team repository's dataset/README.md.
+
+Antonio, N., de Almeida, A., & Nunes, L. (2019). Hotel booking demand datasets. Data in Brief, 22, 41-49. https://doi.org/10.1016/j.dib.2018.11.126
+Antonio, N., de Almeida, A., & Nunes, L. (2020). A hotel's customers personal, behavioral, demographic, and geographic dataset from Lisbon, Portugal (2015-2018). Data in Brief, 33, 106583. https://doi.org/10.1016/j.dib.2020.106583
+Cairo, A. (2016). The truthful art: Data, charts, and maps for communication. New Riders.
