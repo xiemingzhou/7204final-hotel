@@ -2,7 +2,7 @@
 
 Personal website for CISC7204, University of Macau, based on the confirmed Coordinator / Developer contribution to Class K — Team 03.
 
-Website: https://xiemingzhou.github.io/
+Website: https://xiemingzhou.github.io/7204final-hotel/
 Team project: https://github.com/xiemingzhou/hotel-booking-analysis
 
 ## What is personal and what is shared
@@ -30,7 +30,7 @@ Use the linked team repository and its `code/README.md`. It contains both full d
 
 ## Publication
 
-GitHub Pages user site: repository `xiemingzhou.github.io`, branch `main`, source root `/`. Keep `.nojekyll`. No private contact details, student IDs, raw customer identifiers or credentials are required by this site. Institution, name and project links identify the work.
+GitHub Pages project site: repository `7204final-hotel`, branch `main`, source root `/`. Keep `.nojekyll`. No private contact details, student IDs, raw customer identifiers or credentials are required by this site. Institution, name and project links identify the work.
 
 ## Verification and feedback
 
