@@ -1,0 +1,21 @@
+Feedback and revision record
+Author: XIE MINGZHOU
+Applied: 30 November 2026
+
+Source: supplied project presentation Q&A record, 18 November 2026.
+This is not a new peer review of this portfolio. Website-specific peer feedback has not yet been received.
+
+Team 04, Question 6: What can you conclude from the same booking-channel ranking in the two datasets?
+Response: compare within-source ranks; distinguish individual bookings from historical profile averages.
+Website improvement: an observation-unit banner updates with the selected source; the figure and summary remain separate for each dataset.
+
+Team 05, Question 7: When you selected August in the demo, why did the monthly chart still show all twelve months?
+Response: F3 keeps month context under hotel/stay/ADR filters; August applies to F4 and its table.
+Website improvement: the expanded application example includes the saved actual screen and explicitly describes both filter scopes.
+
+Team 05, Question 8: How do you keep the dashboard, exported CSV tables, and analysis notebook consistent?
+Response: common Python eligibility/metric functions, followed by matching-result comparisons.
+Website improvement: direct evidence links, a workflow explanation and a visible mapping from question to explanation.
+
+The first portfolio version already contained the basic results. This revision strengthens their explanation and traceability; it does not change any calculated values.
+For the exact changes, inspect the Git commit introducing this file and its parent. Subsequent website-peer-review changes should be recorded as new commits after actual feedback is received.

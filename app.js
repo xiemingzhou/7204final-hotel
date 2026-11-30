@@ -14,6 +14,7 @@ for (const button of document.querySelectorAll("[data-channel]")) {
     document.getElementById("channel-caption").textContent = view.caption;
     document.getElementById("channel-table-caption").textContent = view.title;
     document.getElementById("channel-count-label").textContent = view.count;
+    document.getElementById("channel-unit").textContent = key === "bookings" ? "Observation unit: one booking · all available booking years" : "Observation unit: one customer profile · historical average lead time";
     const body = document.getElementById("channel-rows");
     body.replaceChildren();
     for (const row of channelData[key]) {
