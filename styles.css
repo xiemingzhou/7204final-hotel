@@ -9,3 +9,24 @@
 @media print{.header,.source-controls,.actions,.closing-links,.footer{display:none}.wrap{max-width:none;padding-inline:0}.hero,.project-overview,.finding-bottom,.evidence-grid,.reflection-layout,.closing{display:block}.hero-panel{display:none}.section,.hero{padding-block:20px}.finding{break-inside:avoid}.contribution-band{background:white;color:#152e45}.contribution-band h2,.contribution-band h3,.contribution-grid p{color:#152e45}body{font-size:10pt}h1{font-size:28pt}h2{font-size:22pt}}
 
 .unit-banner{font-size:.91rem;color:var(--ink);background:var(--pale);padding:12px 15px;border-left:3px solid var(--blue);margin-bottom:16px}.feedback-table{white-space:normal;text-align:left}.feedback-table td,.feedback-table th{white-space:normal;text-align:left;min-width:160px}.feedback-table th:first-child{min-width:110px}.saved-app{margin-top:20px;border:1px solid var(--line)}
+
+.result-recipe {
+  margin: 1rem 0 1.75rem;
+  padding: clamp(1rem, 3vw, 1.5rem);
+  border: 1px solid #c7ded7;
+  border-inline-start: .25rem solid #00786e;
+  border-radius: .6rem;
+  background: #f0f8f5;
+  color: #142c35;
+}
+.result-recipe h4 { margin: 0 0 .5rem; }
+.result-recipe p { margin: 0 0 .75rem; }
+.result-recipe .recipe-scope { margin: 0; font-size: .9rem; }
+.result-recipe-filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
+  gap: .65rem 1rem;
+  margin: 0 0 1rem;
+}
+.result-recipe-filters dt { font-size: .85rem; }
+.result-recipe-filters dd { margin: 0; font-weight: 650; }

@@ -34,7 +34,7 @@ GitHub Pages project site: repository `7204final-hotel`, branch `main`, source r
 
 ## Verification and feedback
 
-Local and published-site checks are recorded separately in the submission materials. A new peer review of this portfolio is still pending; do not treat the project's 18 November Q&A as a completed website usability test. A peer checklist is supplied to the author outside this public repository.
+A classmate reviewed the portfolio and requested an independently reproducible dashboard example. See the [feedback and revision record](docs/FEEDBACK_RESPONSE.txt) and the [published reproduction card](https://xiemingzhou.github.io/7204final-hotel/#reproduce-august).
 
 ## Attribution
 

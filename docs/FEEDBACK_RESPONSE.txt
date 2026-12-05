@@ -3,7 +3,7 @@ Author: XIE MINGZHOU
 Applied: 30 November 2026
 
 Source: supplied project presentation Q&A record, 18 November 2026.
-This is not a new peer review of this portfolio. Website-specific peer feedback has not yet been received.
+This section records project presentation feedback. The portfolio peer review is recorded below.
 
 Team 04, Question 6: What can you conclude from the same booking-channel ranking in the two datasets?
 Response: compare within-source ranks; distinguish individual bookings from historical profile averages.
@@ -18,4 +18,15 @@ Response: common Python eligibility/metric functions, followed by matching-resul
 Website improvement: direct evidence links, a workflow explanation and a visible mapping from question to explanation.
 
 The first portfolio version already contained the basic results. This revision strengthens their explanation and traceability; it does not change any calculated values.
-For the exact changes, inspect the Git commit introducing this file and its parent. Subsequent website-peer-review changes should be recorded as new commits after actual feedback is received.
+For the presentation-related changes, inspect the Git commit introducing this file and its parent.
+
+Portfolio peer feedback — 5 December 2026
+A classmate said the portfolio explains my role clearly and asked for a short,
+independently reproducible example of the August Resort Hotel selection. They
+requested the 8+ night and positive-ADR filters, with an expected 164 bookings
+and a median of about EUR 148 per night.
+
+Response — Added a visible “Reproduce this result” card directly below the
+room-rate chart. The card links to the local Dash run instructions and names
+the exact controls, the expected output and the stay-group table to check.
+The broader monthly chart has a separate observation scope.
