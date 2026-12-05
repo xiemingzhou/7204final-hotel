@@ -30,3 +30,4 @@ Response — Added a visible “Reproduce this result” card directly below the
 room-rate chart. The card links to the local Dash run instructions and names
 the exact controls, the expected output and the stay-group table to check.
 The broader monthly chart has a separate observation scope.
+Implementation commit: https://github.com/xiemingzhou/7204final-hotel/commit/379d914e5f291708c1228da190bcdd6e0b4005b4
